@@ -1,0 +1,105 @@
+.detail-page { max-width: 700px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+.detail-error { text-align: center; padding: 4rem; color: rgba(255,255,255,0.5); }
+.detail-error a { color: #63b3ed; }
+
+.back-btn {
+  background: none;
+  border: none;
+  color: rgba(255,255,255,0.5);
+  font-size: 0.9rem;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 1.5rem;
+  transition: color 0.2s;
+}
+.back-btn:hover { color: #e2e8f0; }
+
+.detail-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.09);
+  border-radius: 18px;
+  padding: 2rem;
+}
+
+.detail-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+  padding-bottom: 1.75rem;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+
+.detail-icon { font-size: 2.5rem; line-height: 1; }
+
+.badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 20px;
+  margin-bottom: 0.5rem;
+}
+.badge-lost { background: rgba(252,129,74,0.2); color: #fc814a; }
+.badge-found { background: rgba(72,199,142,0.2); color: #48c78e; }
+.badge-matched { background: rgba(159,122,234,0.2); color: #9f7aea; }
+
+.detail-title { font-size: 1.5rem; font-weight: 700; color: #e2e8f0; margin: 0; }
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+}
+
+.detail-field { display: flex; flex-direction: column; gap: 0.3rem; }
+
+.field-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: rgba(255,255,255,0.35);
+}
+
+.field-value { font-size: 0.95rem; color: #e2e8f0; }
+
+.detail-desc-section {
+  margin-bottom: 1.75rem;
+}
+
+.detail-desc {
+  margin-top: 0.6rem;
+  color: rgba(255,255,255,0.65);
+  line-height: 1.7;
+  font-size: 0.9rem;
+}
+
+.matched-notice {
+  background: rgba(159,122,234,0.1);
+  border: 1px solid rgba(159,122,234,0.3);
+  border-radius: 10px;
+  padding: 0.9rem 1.1rem;
+  font-size: 0.88rem;
+  color: #9f7aea;
+  margin-bottom: 1rem;
+  display: flex;
+  gap: 0.5rem;
+}
+.matched-notice a { color: #c4b5fd; }
+
+.detail-actions { margin-top: 1rem; }
+
+.btn-primary-link {
+  display: inline-block;
+  padding: 0.75rem 1.75rem;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #4299e1, #667eea);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: opacity 0.2s;
+}
+.btn-primary-link:hover { opacity: 0.88; }

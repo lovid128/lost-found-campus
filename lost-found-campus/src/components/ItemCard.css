@@ -1,0 +1,103 @@
+.item-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 1.25rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+
+.item-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #63b3ed, #9f7aea);
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.item-card:hover { 
+  border-color: rgba(99,179,237,0.3);
+  transform: translateY(-2px);
+  background: rgba(255,255,255,0.07);
+}
+
+.item-card:hover::before { opacity: 1; }
+
+.item-card.matched { opacity: 0.55; cursor: default; }
+.item-card.compact { padding: 0.9rem; }
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.cat-icon { font-size: 1.3rem; }
+
+.badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: 20px;
+}
+
+.badge-lost { background: rgba(252,129,74,0.2); color: #fc814a; }
+.badge-found { background: rgba(72,199,142,0.2); color: #48c78e; }
+.badge-matched { background: rgba(159,122,234,0.2); color: #9f7aea; }
+
+.match-score {
+  margin-left: auto;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #f6e05e;
+  background: rgba(246,224,94,0.15);
+  padding: 0.15rem 0.5rem;
+  border-radius: 10px;
+}
+
+.card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #e2e8f0;
+  margin: 0 0 0.5rem;
+  line-height: 1.3;
+}
+
+.card-desc {
+  font-size: 0.82rem;
+  color: rgba(255,255,255,0.5);
+  margin: 0 0 0.75rem;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card-meta {
+  display: flex;
+  gap: 0.75rem;
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.4);
+}
+
+.btn-match {
+  margin-top: 0.75rem;
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid rgba(99,179,237,0.4);
+  border-radius: 8px;
+  background: rgba(99,179,237,0.1);
+  color: #63b3ed;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-match:hover { background: rgba(99,179,237,0.25); }
