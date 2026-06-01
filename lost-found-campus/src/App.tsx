@@ -10,7 +10,7 @@ import './App.css';
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/lost-found-campus">
       <Navbar />
       <main>
         <Routes>
