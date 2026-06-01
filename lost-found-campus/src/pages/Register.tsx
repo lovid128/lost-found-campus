@@ -11,7 +11,7 @@ const EMPTY_FORM: FormData = {
   type: 'lost',
   title: '',
   category: '전자기기',
-  location: '도서관',
+  location: '중앙도서관',
   description: '',
   contact: '',
   date: new Date().toISOString().split('T')[0],
